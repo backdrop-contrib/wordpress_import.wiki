@@ -43,3 +43,25 @@ In Backdrop :
  * Posts that were previously imported will not be imported again, but new
    comments on old posts will be imported
  * A summary of the imported objects is displayed at the end of the process
+
+Known Issues
+------------
+
+ - No rollback if something wrong happens. You must make a backup of your
+   database before importing a blog. You can use an extra module such as "Backup
+   and Migrate" to easily backup your Drupal database.
+ - User passwords aren't transferred from WordPress, a password for new users
+   must be set after importing. This is a limitation of the WordPress WXR export
+   format.
+ - Blogroll isn't imported because it isn't included in the WXR export file
+   created by WordPress. However, you can find instructions on how to export
+   your site's blogroll as an OPML file : http://codex.wordpress.org/FAQ_Working_with_WordPress#How_do_I_import_links_.28blogroll.29_from_another_WordPress_blog.3F
+
+   This OPML file can then be imported into Drupal through a module such as
+   Feeds : http://drupal.org/project/feeds
+ - Special WordPress tags such as [video] and [caption] are not automatically
+   translated into HTML
+ - Password-protected posts are imported as unpublished nodes. This function can
+   be replicated using this module : http://drupal.org/project/protected_node
+ - WordPress redirects, attachments and custom fields are not imported, patches
+   welcome.
