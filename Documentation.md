@@ -7,6 +7,8 @@ Features
  - Possibility to preserve links using path aliases or redirects
  - Possibility to transfer images referenced in the posts into Backdrop
  - Skips already imported posts (new comments are still imported)
+ - Recognizes and imports multilingual WP-Sites translated with the Stella Plugin. If desired nodes, the responding menu entries and redirects are created in the right languages.
+
 
 
 USAGE
@@ -30,6 +32,7 @@ In Backdrop :
  * Install this module using the official Backdrop CMS instructions at
   https://backdropcms.org/guide/modules
  * Activate the module in the administration page
+ * If you want to import a multilingual WP-Site, create and enable the languages in Backdrop und set your default language.
  * Click on the new menu "Administration > Content > Wordpress Import"
  * Click "Browse..." then select the file WXR previously downloaded from 
    WordPress
