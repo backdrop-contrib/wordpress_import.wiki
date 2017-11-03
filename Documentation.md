@@ -29,7 +29,6 @@ In Backdrop :
    backup of your Backdrop database.
  * Install this module using the official Backdrop CMS instructions at
   https://backdropcms.org/guide/modules
- * Log in to your site as super user (first user created in Drupal)
  * Activate the module in the administration page
  * Click on the new menu "Administration > Content > Wordpress Import"
  * Click "Browse..." then select the file WXR previously downloaded from 
