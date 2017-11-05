@@ -1,6 +1,7 @@
 Features
 --------
  - Batch processing
+ - Added rollback option.
  - XML stream-based processing allowing large blogs to be imported
  - Selectable content type and language for imported posts and pages
  - Possibility to disable importing of comments, categories and tags, and trackbacks
@@ -49,10 +50,6 @@ In Backdrop :
 
 Known Issues
 ------------
-
- - No rollback if something wrong happens. You must make a backup of your
-   database before importing a blog. You can use an extra module such as "Backup
-   and Migrate" to easily backup your Drupal database.
  - User passwords aren't transferred from WordPress, a password for new users
    must be set after importing. This is a limitation of the WordPress WXR export
    format.
