@@ -33,6 +33,7 @@ In Backdrop :
  * Install this module using the official Backdrop CMS instructions at
   https://backdropcms.org/guide/modules
  * Activate the module in the administration page
+ * create the content types and the taxonomies you want to import to
  * If you want to import a multilingual WP-Site, create and enable the languages in Backdrop und set your default language.
  * Click on the new menu "Administration > Content > Wordpress Import"
  * Click "Browse..." then select the file WXR previously downloaded from 
